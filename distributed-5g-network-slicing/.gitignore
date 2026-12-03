@@ -1,0 +1,39 @@
+# ==========================================
+# Python Bytecode & Cache
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==========================================
+# Virtual Environments (Used on the VMs)
+# ==========================================
+venv/
+env/
+.venv/
+ENV/
+
+# ==========================================
+# VS Code Workspace Settings
+# ==========================================
+.vscode/
+*.code-workspace
+
+# ==========================================
+# OS Generated Files (Windows & Linux)
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# Environment Variables (Secrets)
+# ==========================================
+.env
+# Milestone 9/10 local runner state (host_pc/local_cluster.py)
+.local_cluster/
+.bench_state/
+.demo_state/
+.geo_state/
+geo_nodes.json
+.edge_state/

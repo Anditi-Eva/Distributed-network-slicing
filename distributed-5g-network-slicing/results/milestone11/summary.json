@@ -1,0 +1,31 @@
+{
+  "run_id": "653f5533bb",
+  "rpc_ping": {
+    "requests": 100,
+    "concurrency": 10,
+    "successes": 100,
+    "throughput_calls_per_s": 239.8516373667571,
+    "latency_mean_ms": 40.136149000609294,
+    "latency_p50_ms": 40.170800013584085,
+    "latency_p95_ms": 53.03300000377931
+  },
+  "shared_state": {
+    "writes": 30,
+    "replica_consistency_checks": 30,
+    "final_read_consistent": true,
+    "cas_race_successes": 1,
+    "cas_race_conflicts": 1,
+    "race_consistency_ok": true,
+    "tombstone_consistency_ok": true,
+    "write_latency_mean_ms": 62.683720001465794,
+    "write_latency_p95_ms": 77.55339999857824,
+    "write_throughput_ops_per_s": 10.878256392465282,
+    "direct_replica_read_ms": 19.829199998639524,
+    "estimated_synchronization_overhead_ms": 42.85452000282627,
+    "average_write_message_count": 18,
+    "average_write_message_bytes": 4305.933333333333,
+    "deleted_tombstone_version": 33,
+    "consistency_model": "synchronous all-reachable replicas through one serialized gateway"
+  },
+  "limits": "Single gateway serializes writes. Results characterize this two-worker Compose host, not a production cluster."
+}
